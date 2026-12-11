@@ -20,7 +20,7 @@ import java.util.Calendar
 
 class MainActivity : Activity() {
 
-    private val axes = listOf("روستایی", "غرب", "شرق", "مرکز", "جنوب")
+    private val axes = listOf("روستایی", "غرب", "شرق", "مرکز", "جنوب", "صدرا")
     private val prefs by lazy { getSharedPreferences("silex_manager", MODE_PRIVATE) }
     private var selectedAxis: String? = null
     private lateinit var root: LinearLayout
